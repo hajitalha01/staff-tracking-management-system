@@ -26,6 +26,11 @@ CSRF_TRUSTED_ORIGINS = [
     'https://*.trycloudflare.com',
 ]
 
+# Send a cross-origin Referer (origin only) so OpenStreetMap tile requests
+# are not treated as policy-violating no-Referer requests. SecurityMiddleware
+# remains enabled; this only relaxes the Referrer-Policy header value.
+SECURE_REFERRER_POLICY = 'strict-origin-when-cross-origin'
+
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',

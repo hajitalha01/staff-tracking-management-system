@@ -7,3 +7,15 @@ __pycache__/
 
 # Virtual environment
 venv/
+
+# Database
+*.sqlite3
+
+# User uploaded media
+media/
+
+# IDE files
+.vscode/
+
+# Python cache
+.pytest_cache/

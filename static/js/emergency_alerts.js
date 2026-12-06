@@ -266,10 +266,11 @@
               zoom: 15,
               zoomControl: true,
             });
-            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-              maxZoom: 19,
-              attribution: '&copy; OpenStreetMap',
-            }).addTo(mapInstance);
+            L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 19,
+              attribution: '&copy; OpenStreetMap contributors'
+             }).addTo(mapInstance);
+          ;
             L.marker([lat, lng]).addTo(mapInstance)
               .bindPopup('<strong>' + esc(a.staff_name) + '</strong><br>' + esc(a.location_address || a.assigned_center))
               .openPopup();

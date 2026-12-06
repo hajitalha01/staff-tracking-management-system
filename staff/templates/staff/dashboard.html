@@ -151,7 +151,7 @@
 <script>
 document.addEventListener('DOMContentLoaded', function(){
   var map = L.map('liveMap', {zoomControl:false, dragging:false, scrollWheelZoom:false}).setView([34.0151, 71.5249], 14);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
 
   if (navigator.geolocation) {
     navigator.geolocation.getCurrentPosition(function(pos){
